@@ -4,10 +4,18 @@ The second image shows the main page of the application and displays the weather
 ![image1](https://github.com/GarethOLeary/G00375321/blob/master/images/homepage.PNG)
 ![image2](https://github.com/GarethOLeary/G00375321/blob/master/images/weatherpage.PNG)
 
-The third image is of the city page where you can type any city in the world and get the weather forecast of that city. There is a box which is blue and you type the city of your choice , when this is done you press save changes. This will be saved to local storage and the city will change on the weather page and display the forecast. I added an image to the page and alose have a back button that brings you to home and a header and footer. 
+The third image is of the city page where you can type any city in the world and get the weather forecast of that city. There is a box which is blue and you type the city of your choice , when this is done you press save changes. This will be saved to local storage and the city will change on the weather page and display the forecast. I added an image to the page and have a back button that brings you to home and a header and footer. 
 
-The fourth image displays the about page which gives contact details, the name of the app and what versions the application run on. As well as the header and footer I added a image to the page. 
+The fourth image displays the about page which gives contact details, the name of the app and what versions the application run on. As well as the header and footer I added a image to the page.There is also a back button that will take you to the homepage.
+
+
 ![image3](https://github.com/GarethOLeary/G00375321/blob/master/images/citypage.PNG)
 ![image4](https://github.com/GarethOLeary/G00375321/blob/master/images/aboutpage.PNG)
+
+
+
+The fifth image shows a button saying geolocation and two empty spaces next to latitude and longitude. This is also the about page and when you press the geolocation button the latitude and longitude coordinates of your current location will show. 
+
+![image5](https://github.com/GarethOLeary/G00375321/blob/master/images/aboutp.PNG)
 
  
