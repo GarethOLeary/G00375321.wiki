@@ -1,1 +1,2 @@
-This is a user guide for my weather application GLWeather showing how the application works. 
+This is a user guide for my weather application GLWeather showing how the application works.The guide will give you a better understanding of the application and its features. The first image is what you seen when you run the app. It has a header, footer and an image. The home page has three buttons that take you to the weather page, city page and about page. 
+![image1](https://github.com/GarethOLeary/G00375321/blob/master/images/homepage.PNG)
